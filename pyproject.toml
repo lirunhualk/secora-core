@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secora-core"
+version = "0.1.0"
+description = "Read-only personal security checks, reports and MCP tools"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+secora = "secora.cli:main"
+secora-mcp = "secora.mcp:main"
+
+[tool.setuptools]
+packages = ["secora"]

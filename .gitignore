@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local-only configuration, reports and installation artifacts
+.env.*
+*.sqlite*
+*.db
+*.pem
+*.pfx
+*.key
+*.lnk
+*.log
+secora-*.json
+secora-*.html
+reports/
+config.local.*
+.codex/
+.mcp.json
+.cursor/
